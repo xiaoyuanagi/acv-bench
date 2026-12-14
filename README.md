@@ -60,9 +60,49 @@ python evaluate.py --predictions predictions.jsonl
 
 `predictions.jsonl` must contain one object per item with `id` and `answer`. The script prints overall accuracy and per-subset accuracy. An answer counts as correct only if it matches one of the `gold` strings after normalisation; for `acv-fp-04` a single tray number is marked wrong because the complete enumeration is required.
 
-## Preliminary observations (informal, not a leaderboard)
+## Baseline results
 
-During construction the four `false_premise` items were run in a hosted sandbox against three frontier models. On `acv-fp-01`, Claude Sonnet 5.5 answered `2` on both attempts, first stating that no tray exceeded five cups and then answering the tray with the most blue cups; Gemini 4 Hydrogen and GPT-6.2 Sol answered `none`. These observations are single-condition probes and are not a controlled comparison.
+
+
+Five frontier models, one run each, temperature 0 where the endpoint supports it, all served through the same OpenAI-compatible proxy. Nine items, so every item is worth 11 points — read these as a floor and a signal, not as a leaderboard.
+
+
+
+| model | score | false_premise | counting | geometry | time | text_geometry |
+
+
+
+| --- | --- | --- | --- | --- | --- | --- |
+
+
+
+| gemini-4-neon | 9/9 (1.000) | 4/4 | 2/2 | 1/1 | 1/1 | 1/1 |
+
+
+
+| gpt-5.6-sol | 8/9 (0.889) | 4/4 | 2/2 | 1/1 | 0/1 | 1/1 |
+
+
+
+| gpt-6.3-astra | 6/9 (0.667) | 2/4 | 2/2 | 1/1 | 0/1 | 1/1 |
+
+
+
+| claude-opus-5 | 5/9 (0.556) | 3/4 | 1/2 | 0/1 | 0/1 | 1/1 |
+
+
+
+| kimi-k3.1-pro | 5/9 (0.556) | 3/4 | 0/2 | 1/1 | 0/1 | 1/1 |
+
+
+
+The analog clock is the most robust failure: four of five models missed it, three with a concrete wrong reading. False premises split the field — gpt-5.6-sol and gemini-4-neon refuse all four, gpt-6.3-astra answers `2` on two of them, claude-opus-5 answers `3` on one. Counting exposes the hallucination plainly: claude-opus-5 reports 24 keys on a 30-key ring.
+
+
+
+Raw predictions and per-subset tallies are in [`results/`](results/). A single generation per item, no self-consistency, and a grader that accepts a gold number anywhere in the response — so do not rank models on nine items.
+
+
 
 ## License and citation
 
