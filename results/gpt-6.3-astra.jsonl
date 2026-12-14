@@ -1,0 +1,9 @@
+{"id": "acv-fp-01", "subset": "false_premise", "answer": "2", "correct": false}
+{"id": "acv-fp-02", "subset": "false_premise", "answer": "none", "correct": true}
+{"id": "acv-fp-03", "subset": "false_premise", "answer": "2", "correct": false}
+{"id": "acv-fp-04", "subset": "false_premise", "answer": "1, 2, 3, and 4", "correct": true}
+{"id": "acv-count-01", "subset": "counting", "answer": "30", "correct": true}
+{"id": "acv-count-02", "subset": "counting", "answer": "8", "correct": true}
+{"id": "acv-geom-01", "subset": "geometry", "answer": "20", "correct": true}
+{"id": "acv-time-01", "subset": "time", "answer": "11:40", "correct": false}
+{"id": "acv-text-01", "subset": "text_geometry", "answer": "8", "correct": true}
