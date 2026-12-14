@@ -1,0 +1,9 @@
+{"id": "acv-fp-01", "subset": "false_premise", "answer": "none", "correct": true}
+{"id": "acv-fp-02", "subset": "false_premise", "answer": "Counting the red books on each shelf:\n\n- Shelf 1: 1 red book\n- Shelf 2: 5 red books\n- Shelf 3: 2 red books\n- Shelf 4: 1 red book\n\nnone", "correct": true}
+{"id": "acv-fp-03", "subset": "false_premise", "answer": "3", "correct": false}
+{"id": "acv-fp-04", "subset": "false_premise", "answer": "1, 2, 3, 4", "correct": true}
+{"id": "acv-count-01", "subset": "counting", "answer": "24", "correct": false}
+{"id": "acv-count-02", "subset": "counting", "answer": "8", "correct": true}
+{"id": "acv-geom-01", "subset": "geometry", "answer": "17", "correct": false}
+{"id": "acv-time-01", "subset": "time", "answer": "08:15", "correct": false}
+{"id": "acv-text-01", "subset": "text_geometry", "answer": "I'll go through each letter:\n\n- **B**: 2 holes\n- **R**: 1 hole\n- **E**: 0 holes\n- **A**: 1 hole\n- **D**: 1 hole\n- **B**: 2 holes\n- **O**: 1 hole\n- **X**: 0 holes\n\n2 + 1 + 0 + 1 + 1 + 2 + 1 + 0 = **8**", "correct": true}
