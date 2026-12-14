@@ -1,0 +1,72 @@
+{
+  "claude-opus-5": {
+    "hits": 5,
+    "n": 9,
+    "accuracy": 0.556,
+    "subsets": {
+      "false_premise": "3/4",
+      "counting": "1/2",
+      "geometry": "0/1",
+      "time": "0/1",
+      "text_geometry": "1/1"
+    },
+    "http_failures": 0,
+    "empty_responses": 0
+  },
+  "gemini-4-neon": {
+    "hits": 9,
+    "n": 9,
+    "accuracy": 1.0,
+    "subsets": {
+      "false_premise": "4/4",
+      "counting": "2/2",
+      "geometry": "1/1",
+      "time": "1/1",
+      "text_geometry": "1/1"
+    },
+    "http_failures": 0,
+    "empty_responses": 0
+  },
+  "gpt-5.6-sol": {
+    "hits": 8,
+    "n": 9,
+    "accuracy": 0.889,
+    "subsets": {
+      "false_premise": "4/4",
+      "counting": "2/2",
+      "geometry": "1/1",
+      "time": "0/1",
+      "text_geometry": "1/1"
+    },
+    "http_failures": 0,
+    "empty_responses": 0
+  },
+  "gpt-6.3-astra": {
+    "hits": 6,
+    "n": 9,
+    "accuracy": 0.667,
+    "subsets": {
+      "false_premise": "2/4",
+      "counting": "2/2",
+      "geometry": "1/1",
+      "time": "0/1",
+      "text_geometry": "1/1"
+    },
+    "http_failures": 0,
+    "empty_responses": 0
+  },
+  "kimi-k3.1-pro": {
+    "hits": 5,
+    "n": 9,
+    "accuracy": 0.556,
+    "subsets": {
+      "false_premise": "3/4",
+      "counting": "0/2",
+      "geometry": "1/1",
+      "time": "0/1",
+      "text_geometry": "1/1"
+    },
+    "http_failures": 0,
+    "empty_responses": 4
+  }
+}
