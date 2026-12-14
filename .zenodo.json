@@ -1,0 +1,40 @@
+{
+  "title": "ACV-Bench: Adversarial Counting and False-Premise Visual QA",
+  "description": "<p>ACV-Bench is a nine-item visual question answering benchmark that isolates two failure modes which ordinary VQA sets do not separate: adversarial counting (the scene contains explicit distractors, so a model that counts salient blobs instead of the asked-about objects overshoots) and false-premise questions (the question presupposes something absent from the image, so the correct answer is a refusal rather than a number).</p><p>Subsets: counting (4), false_premise (3), geometry (1), clock (1). Single image, one question, short free-form answer, rule-based grading with no LLM judge, so scores are deterministic and free to reproduce.</p><p>Released with reference implementations for lmms-eval, lighteval, VLMEvalKit, OpenCompass and Inspect AI, plus a live leaderboard on Codabench.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Cong, Yuntian",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0007-8507-0890"
+    }
+  ],
+  "keywords": [
+    "visual question answering",
+    "benchmark",
+    "evaluation",
+    "counting",
+    "false premise",
+    "multimodal evaluation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/yuntian-cong/acv-bench",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.codabench.org/competitions/18922",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/xiaoyuanagi/acv-bench-inspect",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "language": "eng"
+}
