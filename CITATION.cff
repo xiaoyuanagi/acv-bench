@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "ACV-Bench: Adversarial Counting and False-Premise Visual QA Benchmark"
+message: "If you use this benchmark, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Cong"
+    given-names: "Yuntian"
+    affiliation: "Independent Researcher, Luoyang, China"
+    orcid: "https://orcid.org/0009-0007-8507-0890"
+year: 2026
+license: CC-BY-4.0
+url: "https://huggingface.co/datasets/yuntian-cong/acv-bench"
